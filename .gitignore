@@ -1,0 +1,8 @@
+# Downloaded data files (too large for git)
+*.json
+!download_github_advisories.py
+!writeups.json
+
+# Python
+__pycache__/
+*.pyc
